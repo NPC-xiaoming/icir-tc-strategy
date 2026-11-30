@@ -6,22 +6,22 @@
     "quote_provider": "sina",
     "baseline_date": "2026-10-16",
     "migration_note": "沿用旧口径最后可信持仓权重；切换日收盘建立新基准，不计算此前收益",
-    "last_run": "2026-11-27",
-    "nav": 0.9696699524263903,
-    "benchmark_nav": 0.974212663739307,
+    "last_run": "2026-11-30",
+    "nav": 0.9819299509811633,
+    "benchmark_nav": 0.9865017444658005,
     "version": "1.1.1",
     "config_hash": "0da370995361970c814a493000c9a93337df483047e8cf739fc8b9b61fefc1c3",
-    "recorded_at": "2026-11-28T02:56:39.625979+08:00",
+    "recorded_at": "2026-12-01T06:29:36.134185+08:00",
     "benchmark": "沪深300官方价格指数",
     "missing_symbols": [],
     "held_missing_symbols": [],
     "provisional": false,
     "unresolved_quotes": [],
     "chart_metrics": {
-      "online_nav": 0.9696699524263903,
-      "benchmark_nav": 0.974212663739307,
-      "excess": -0.004662956541213958,
-      "drawdown": -0.03048755805517278
+      "online_nav": 0.9819299509811633,
+      "benchmark_nav": 0.9865017444658005,
+      "excess": -0.00463434911320193,
+      "drawdown": -0.018229550980357945
     },
     "last_signal_date": "2026-10-30",
     "factor_weights": {
@@ -43,2030 +43,2030 @@
       {
         "symbol": "000001",
         "name": "平安银行",
-        "weight": 0.000548248,
+        "weight": 0.0005409602,
         "benchmark_weight": 0.0051017795,
         "industry": "银行"
       },
       {
         "symbol": "000002",
         "name": "万科A",
-        "weight": 0.0004354345,
+        "weight": 0.0004330324,
         "benchmark_weight": 0.0009834756,
         "industry": "房地产"
       },
       {
         "symbol": "000063",
         "name": "中兴通讯",
-        "weight": 0.0004851289,
+        "weight": 0.0004936082,
         "benchmark_weight": 0.0039851249,
         "industry": "通信"
       },
       {
         "symbol": "000100",
         "name": "TCL科技",
-        "weight": 0.021976471,
+        "weight": 0.0211861662,
         "benchmark_weight": 0.0044563736,
         "industry": "电子"
       },
       {
         "symbol": "000157",
         "name": "中联重科",
-        "weight": 0.0004947048,
+        "weight": 0.0004941555,
         "benchmark_weight": 0.0013215453,
         "industry": "机械设备"
       },
       {
         "symbol": "000166",
         "name": "申万宏源",
-        "weight": 0.0005220384,
+        "weight": 0.0005112304,
         "benchmark_weight": 0.0017108377,
         "industry": "非银金融"
       },
       {
         "symbol": "000301",
         "name": "东方盛虹",
-        "weight": 0.0004469904,
+        "weight": 0.0004427932,
         "benchmark_weight": 0.0012600781,
         "industry": "石油石化"
       },
       {
         "symbol": "000333",
         "name": "美的集团",
-        "weight": 0.0353358911,
+        "weight": 0.0349232095,
         "benchmark_weight": 0.0195875549,
         "industry": "家用电器"
       },
       {
         "symbol": "000338",
         "name": "潍柴动力",
-        "weight": 0.0004864819,
+        "weight": 0.0004900417,
         "benchmark_weight": 0.0048968887,
         "industry": "汽车"
       },
       {
         "symbol": "000408",
         "name": "藏格矿业",
-        "weight": 0.0004609537,
+        "weight": 0.0004557767,
         "benchmark_weight": 0.0024074662,
         "industry": "基础化工"
       },
       {
         "symbol": "000425",
         "name": "徐工机械",
-        "weight": 0.0004678479,
+        "weight": 0.000467634,
         "benchmark_weight": 0.0024689334,
         "industry": "机械设备"
       },
       {
         "symbol": "000538",
         "name": "云南白药",
-        "weight": 0.0170452696,
+        "weight": 0.016586696,
         "benchmark_weight": 0.0021615973,
         "industry": "医药生物"
       },
       {
         "symbol": "000568",
         "name": "泸州老窖",
-        "weight": 0.0004836158,
+        "weight": 0.000479825,
         "benchmark_weight": 0.0025611343,
         "industry": "食品饮料"
       },
       {
         "symbol": "000596",
         "name": "古井贡酒",
-        "weight": 0.0004946977,
+        "weight": 0.0004807227,
         "benchmark_weight": 0.0007068731,
         "industry": "食品饮料"
       },
       {
         "symbol": "000617",
         "name": "中油资本",
-        "weight": 0.0004635477,
+        "weight": 0.0004622786,
         "benchmark_weight": 0.0007068731,
         "industry": "非银金融"
       },
       {
         "symbol": "000625",
         "name": "长安汽车",
-        "weight": 0.0004548079,
+        "weight": 0.0004491293,
         "benchmark_weight": 0.0015674142,
         "industry": "汽车"
       },
       {
         "symbol": "000630",
         "name": "铜陵有色",
-        "weight": 0.0111267956,
+        "weight": 0.0110372296,
         "benchmark_weight": 0.0017518158,
         "industry": "有色金属"
       },
       {
         "symbol": "000651",
         "name": "格力电器",
-        "weight": 0.0111418436,
+        "weight": 0.0109316739,
         "benchmark_weight": 0.0077858482,
         "industry": "家用电器"
       },
       {
         "symbol": "000657",
         "name": "中钨高新",
-        "weight": 0.0004852866,
+        "weight": 0.0005142747,
         "benchmark_weight": 0.0014752133,
         "industry": "有色金属"
       },
       {
         "symbol": "000708",
         "name": "中信特钢",
-        "weight": 0.0005143797,
+        "weight": 0.0005099895,
         "benchmark_weight": 0.000553205,
         "industry": "钢铁"
       },
       {
         "symbol": "000725",
         "name": "京东方A",
-        "weight": 0.0097818988,
+        "weight": 0.0095786842,
         "benchmark_weight": 0.007324844,
         "industry": "电子"
       },
       {
         "symbol": "000768",
         "name": "中航西飞",
-        "weight": 0.0004266379,
+        "weight": 0.0004344254,
         "benchmark_weight": 0.0013830125,
         "industry": "国防军工"
       },
       {
         "symbol": "000776",
         "name": "广发证券",
-        "weight": 0.0004903644,
+        "weight": 0.000496049,
         "benchmark_weight": 0.0024074662,
         "industry": "非银金融"
       },
       {
         "symbol": "000792",
         "name": "盐湖股份",
-        "weight": 0.0005071934,
+        "weight": 0.000506621,
         "benchmark_weight": 0.0031143393,
         "industry": "基础化工"
       },
       {
         "symbol": "000807",
         "name": "云铝股份",
-        "weight": 0.0004522214,
+        "weight": 0.0004398901,
         "benchmark_weight": 0.0023869771,
         "industry": "有色金属"
       },
       {
         "symbol": "000858",
         "name": "五 粮 液",
-        "weight": 0.0004793952,
+        "weight": 0.0004711265,
         "benchmark_weight": 0.0065462592,
         "industry": "食品饮料"
       },
       {
         "symbol": "000895",
         "name": "双汇发展",
-        "weight": 0.0005045042,
+        "weight": 0.0005111119,
         "benchmark_weight": 0.0011473882,
         "industry": "食品饮料"
       },
       {
         "symbol": "000938",
         "name": "紫光股份",
-        "weight": 0.0004937599,
+        "weight": 0.0005302245,
         "benchmark_weight": 0.0023767326,
         "industry": "计算机"
       },
       {
         "symbol": "000963",
         "name": "华东医药",
-        "weight": 0.0004440124,
+        "weight": 0.0004435806,
         "benchmark_weight": 0.0010551873,
         "industry": "医药生物"
       },
       {
         "symbol": "000975",
         "name": "山金国际",
-        "weight": 0.0005727312,
+        "weight": 0.0005643855,
         "benchmark_weight": 0.0016288814,
         "industry": "有色金属"
       },
       {
         "symbol": "000977",
         "name": "浪潮信息",
-        "weight": 0.0004232629,
+        "weight": 0.0004443139,
         "benchmark_weight": 0.0025201561,
         "industry": "计算机"
       },
       {
         "symbol": "000988",
         "name": "华工科技",
-        "weight": 0.0004974885,
+        "weight": 0.00054039,
         "benchmark_weight": 0.0028274922,
         "industry": "机械设备"
       },
       {
         "symbol": "000999",
         "name": "华润三九",
-        "weight": 0.0004983299,
+        "weight": 0.0004826363,
         "benchmark_weight": 0.0007580957,
         "industry": "医药生物"
       },
       {
         "symbol": "001391",
         "name": "国货航",
-        "weight": 0.0004611436,
+        "weight": 0.0004565506,
         "benchmark_weight": 0.000266358,
         "industry": "交通运输"
       },
       {
         "symbol": "001965",
         "name": "招商公路",
-        "weight": 0.0164599781,
+        "weight": 0.0164090593,
         "benchmark_weight": 0.0009424974,
         "industry": "交通运输"
       },
       {
         "symbol": "001979",
         "name": "招商蛇口",
-        "weight": 0.000456451,
+        "weight": 0.0004565251,
         "benchmark_weight": 0.0013215453,
         "industry": "房地产"
       },
       {
         "symbol": "002001",
         "name": "新和成",
-        "weight": 0.0004982177,
+        "weight": 0.0004902304,
         "benchmark_weight": 0.0017723049,
         "industry": "基础化工"
       },
       {
         "symbol": "002027",
         "name": "分众传媒",
-        "weight": 0.0004761906,
+        "weight": 0.0004693732,
         "benchmark_weight": 0.0023972217,
         "industry": "传媒"
       },
       {
         "symbol": "002028",
         "name": "思源电气",
-        "weight": 0.0005010741,
+        "weight": 0.0005222359,
         "benchmark_weight": 0.0028684704,
         "industry": "电力设备"
       },
       {
         "symbol": "002050",
         "name": "三花智控",
-        "weight": 0.0004898887,
+        "weight": 0.0005242368,
         "benchmark_weight": 0.0033602082,
         "industry": "家用电器"
       },
       {
         "symbol": "002074",
         "name": "国轩高科",
-        "weight": 0.0004613559,
+        "weight": 0.0004658574,
         "benchmark_weight": 0.00110641,
         "industry": "电力设备"
       },
       {
         "symbol": "002142",
         "name": "宁波银行",
-        "weight": 0.0005018877,
+        "weight": 0.0004930382,
         "benchmark_weight": 0.005245203,
         "industry": "银行"
       },
       {
         "symbol": "002179",
         "name": "中航光电",
-        "weight": 0.004457249,
+        "weight": 0.0045959009,
         "benchmark_weight": 0.0019054839,
         "industry": "国防军工"
       },
       {
         "symbol": "002202",
         "name": "金风科技",
-        "weight": 0.0004505358,
+        "weight": 0.0004613712,
         "benchmark_weight": 0.001792794,
         "industry": "电力设备"
       },
       {
         "symbol": "002230",
         "name": "科大讯飞",
-        "weight": 0.0005148095,
+        "weight": 0.000518419,
         "benchmark_weight": 0.0031450729,
         "industry": "计算机"
       },
       {
         "symbol": "002236",
         "name": "大华股份",
-        "weight": 0.0159341636,
+        "weight": 0.0161774145,
         "benchmark_weight": 0.0012498335,
         "industry": "计算机"
       },
       {
         "symbol": "002241",
         "name": "歌尔股份",
-        "weight": 0.0005056567,
+        "weight": 0.0005161467,
         "benchmark_weight": 0.002479178,
         "industry": "电子"
       },
       {
         "symbol": "002294",
         "name": "信立泰",
-        "weight": 0.0004265961,
+        "weight": 0.0004282681,
         "benchmark_weight": 0.0007478512,
         "industry": "医药生物"
       },
       {
         "symbol": "002304",
         "name": "洋河股份",
-        "weight": 0.0004509789,
+        "weight": 0.0004412716,
         "benchmark_weight": 0.0010039646,
         "industry": "食品饮料"
       },
       {
         "symbol": "002311",
         "name": "海大集团",
-        "weight": 0.0004888746,
+        "weight": 0.000482473,
         "benchmark_weight": 0.0017518158,
         "industry": "农林牧渔"
       },
       {
         "symbol": "002352",
         "name": "顺丰控股",
-        "weight": 0.0004848437,
+        "weight": 0.0004752718,
         "benchmark_weight": 0.0035548544,
         "industry": "交通运输"
       },
       {
         "symbol": "002353",
         "name": "杰瑞股份",
-        "weight": 0.0003922574,
+        "weight": 0.0004185682,
         "benchmark_weight": 0.0024484444,
         "industry": "机械设备"
       },
       {
         "symbol": "002371",
         "name": "北方华创",
-        "weight": 0.0250158735,
+        "weight": 0.0271739754,
         "benchmark_weight": 0.0093635069,
         "industry": "电子"
       },
       {
         "symbol": "002384",
         "name": "东山精密",
-        "weight": 0.00042448,
+        "weight": 0.0004611147,
         "benchmark_weight": 0.004978845,
         "industry": "电子"
       },
       {
         "symbol": "002415",
         "name": "海康威视",
-        "weight": 0.0199497486,
+        "weight": 0.0196948575,
         "benchmark_weight": 0.0057164517,
         "industry": "计算机"
       },
       {
         "symbol": "002422",
         "name": "科伦药业",
-        "weight": 0.0005484519,
+        "weight": 0.0005400348,
         "benchmark_weight": 0.0020181738,
         "industry": "医药生物"
       },
       {
         "symbol": "002460",
         "name": "赣锋锂业",
-        "weight": 0.0004631852,
+        "weight": 0.0004723834,
         "benchmark_weight": 0.0017825495,
         "industry": "有色金属"
       },
       {
         "symbol": "002463",
         "name": "沪电股份",
-        "weight": 0.0005085823,
+        "weight": 0.0005399551,
         "benchmark_weight": 0.0053169148,
         "industry": "电子"
       },
       {
         "symbol": "002466",
         "name": "天齐锂业",
-        "weight": 0.0004592487,
+        "weight": 0.0004661699,
         "benchmark_weight": 0.0016083923,
         "industry": "有色金属"
       },
       {
         "symbol": "002475",
         "name": "立讯精密",
-        "weight": 0.0070985261,
+        "weight": 0.0070680867,
         "benchmark_weight": 0.0105006505,
         "industry": "电子"
       },
       {
         "symbol": "002493",
         "name": "荣盛石化",
-        "weight": 0.0004418171,
+        "weight": 0.0004465261,
         "benchmark_weight": 0.0016186369,
         "industry": "石油石化"
       },
       {
         "symbol": "002532",
         "name": "天山铝业",
-        "weight": 0.0004252052,
+        "weight": 0.0004178137,
         "benchmark_weight": 0.0017415713,
         "industry": "有色金属"
       },
       {
         "symbol": "002558",
         "name": "巨人网络",
-        "weight": 0.0004467354,
+        "weight": 0.0004559209,
         "benchmark_weight": 0.0011268991,
         "industry": "传媒"
       },
       {
         "symbol": "002594",
         "name": "比亚迪",
-        "weight": 0.0004744524,
+        "weight": 0.0004675944,
         "benchmark_weight": 0.0100191573,
         "industry": "汽车"
       },
       {
         "symbol": "002600",
         "name": "领益智造",
-        "weight": 0.0005448303,
+        "weight": 0.0005730814,
         "benchmark_weight": 0.0018542612,
         "industry": "电子"
       },
       {
         "symbol": "002625",
         "name": "光启技术",
-        "weight": 0.000470113,
+        "weight": 0.0005019861,
         "benchmark_weight": 0.0014547243,
         "industry": "国防军工"
       },
       {
         "symbol": "002648",
         "name": "卫星化学",
-        "weight": 0.0004708963,
+        "weight": 0.0004669509,
         "benchmark_weight": 0.0019157284,
         "industry": "基础化工"
       },
       {
         "symbol": "002709",
         "name": "天赐材料",
-        "weight": 0.0004514697,
+        "weight": 0.000465726,
         "benchmark_weight": 0.0016801041,
         "industry": "电力设备"
       },
       {
         "symbol": "002714",
         "name": "牧原股份",
-        "weight": 0.0005086287,
+        "weight": 0.0004937456,
         "benchmark_weight": 0.004978845,
         "industry": "农林牧渔"
       },
       {
         "symbol": "002736",
         "name": "国信证券",
-        "weight": 0.0005088,
+        "weight": 0.0004976621,
         "benchmark_weight": 0.0011781218,
         "industry": "非银金融"
       },
       {
         "symbol": "002837",
         "name": "英维克",
-        "weight": 0.0004299245,
+        "weight": 0.0004669619,
         "benchmark_weight": 0.0013010562,
         "industry": "机械设备"
       },
       {
         "symbol": "002916",
         "name": "深南电路",
-        "weight": 0.0020617006,
+        "weight": 0.0022395168,
         "benchmark_weight": 0.0028684704,
         "industry": "电子"
       },
       {
         "symbol": "002920",
         "name": "德赛西威",
-        "weight": 0.0004785518,
+        "weight": 0.0004876288,
         "benchmark_weight": 0.0010346982,
         "industry": "计算机"
       },
       {
         "symbol": "002938",
         "name": "鹏鼎控股",
-        "weight": 0.00457765,
+        "weight": 0.0047106854,
         "benchmark_weight": 0.0017415713,
         "industry": "电子"
       },
       {
         "symbol": "003816",
         "name": "中国广核",
-        "weight": 0.0004742452,
+        "weight": 0.0004734329,
         "benchmark_weight": 0.0017005932,
         "industry": "公用事业"
       },
       {
         "symbol": "300014",
         "name": "亿纬锂能",
-        "weight": 0.0004662389,
+        "weight": 0.0004578932,
         "benchmark_weight": 0.0032167846,
         "industry": "电力设备"
       },
       {
         "symbol": "300015",
         "name": "爱尔眼科",
-        "weight": 0.000498545,
+        "weight": 0.0004906445,
         "benchmark_weight": 0.001792794,
         "industry": "医药生物"
       },
       {
         "symbol": "300033",
         "name": "同花顺",
-        "weight": 0.0004980911,
+        "weight": 0.0004874414,
         "benchmark_weight": 0.0025918679,
         "industry": "计算机"
       },
       {
         "symbol": "300059",
         "name": "东方财富",
-        "weight": 0.000501641,
+        "weight": 0.0004909759,
         "benchmark_weight": 0.0100601354,
         "industry": "非银金融"
       },
       {
         "symbol": "300122",
         "name": "智飞生物",
-        "weight": 0.0005015622,
+        "weight": 0.0005001743,
         "benchmark_weight": 0.0007273621,
         "industry": "医药生物"
       },
       {
         "symbol": "300124",
         "name": "汇川技术",
-        "weight": 0.0004909827,
+        "weight": 0.0004953932,
         "benchmark_weight": 0.0047432207,
         "industry": "机械设备"
       },
       {
         "symbol": "300251",
         "name": "光线传媒",
-        "weight": 0.0004387498,
+        "weight": 0.0004574911,
         "benchmark_weight": 0.0007478512,
         "industry": "传媒"
       },
       {
         "symbol": "300274",
         "name": "阳光电源",
-        "weight": 0.0005298628,
+        "weight": 0.0005267006,
         "benchmark_weight": 0.0042822165,
         "industry": "电力设备"
       },
       {
         "symbol": "300308",
         "name": "中际旭创",
-        "weight": 0.0118376085,
+        "weight": 0.0120531168,
         "benchmark_weight": 0.0278548964,
         "industry": "通信"
       },
       {
         "symbol": "300316",
         "name": "晶盛机电",
-        "weight": 0.0061566875,
+        "weight": 0.0064000251,
         "benchmark_weight": 0.0009220083,
         "industry": "电力设备"
       },
       {
         "symbol": "300394",
         "name": "天孚通信",
-        "weight": 0.0005555951,
+        "weight": 0.0005580572,
         "benchmark_weight": 0.0043744173,
         "industry": "通信"
       },
       {
         "symbol": "300408",
         "name": "三环集团",
-        "weight": 0.0083387456,
+        "weight": 0.0086069138,
         "benchmark_weight": 0.0048046879,
         "industry": "电子"
       },
       {
         "symbol": "300413",
         "name": "芒果超媒",
-        "weight": 0.0005573149,
+        "weight": 0.0005947952,
         "benchmark_weight": 0.0007580957,
         "industry": "传媒"
       },
       {
         "symbol": "300418",
         "name": "昆仑万维",
-        "weight": 0.0004827465,
+        "weight": 0.0005011297,
         "benchmark_weight": 0.0013522789,
         "industry": "传媒"
       },
       {
         "symbol": "300433",
         "name": "蓝思科技",
-        "weight": 0.0005027842,
+        "weight": 0.0005268674,
         "benchmark_weight": 0.0023050208,
         "industry": "电子"
       },
       {
         "symbol": "300450",
         "name": "先导智能",
-        "weight": 0.0004389064,
+        "weight": 0.0004467899,
         "benchmark_weight": 0.001505947,
         "industry": "电力设备"
       },
       {
         "symbol": "300476",
         "name": "胜宏科技",
-        "weight": 0.0005172981,
+        "weight": 0.0005234005,
         "benchmark_weight": 0.0038314569,
         "industry": "电子"
       },
       {
         "symbol": "300498",
         "name": "温氏股份",
-        "weight": 0.0005103543,
+        "weight": 0.0005001139,
         "benchmark_weight": 0.0037699897,
         "industry": "农林牧渔"
       },
       {
         "symbol": "300502",
         "name": "新易盛",
-        "weight": 0.0005812317,
+        "weight": 0.0006082868,
         "benchmark_weight": 0.0123446672,
         "industry": "通信"
       },
       {
         "symbol": "300628",
         "name": "亿联网络",
-        "weight": 0.0005776184,
+        "weight": 0.0005902449,
         "benchmark_weight": 0.000840052,
         "industry": "通信"
       },
       {
         "symbol": "300661",
         "name": "圣邦股份",
-        "weight": 0.0005059907,
+        "weight": 0.0005179593,
         "benchmark_weight": 0.0015981478,
         "industry": "电子"
       },
       {
         "symbol": "300750",
         "name": "宁德时代",
-        "weight": 0.0113107217,
+        "weight": 0.0113202038,
         "benchmark_weight": 0.0278241628,
         "industry": "电力设备"
       },
       {
         "symbol": "300760",
         "name": "迈瑞医疗",
-        "weight": 0.0005015903,
+        "weight": 0.000485814,
         "benchmark_weight": 0.004978845,
         "industry": "医药生物"
       },
       {
         "symbol": "300803",
         "name": "指南针",
-        "weight": 0.0005142316,
+        "weight": 0.000515218,
         "benchmark_weight": 0.0009117638,
         "industry": "计算机"
       },
       {
         "symbol": "300832",
         "name": "新产业",
-        "weight": 0.0004880293,
+        "weight": 0.0004937578,
         "benchmark_weight": 0.0010961655,
         "industry": "医药生物"
       },
       {
         "symbol": "300866",
         "name": "安克创新",
-        "weight": 0.0156191803,
+        "weight": 0.0160320425,
         "benchmark_weight": 0.0010449428,
         "industry": "电子"
       },
       {
         "symbol": "300896",
         "name": "爱美客",
-        "weight": 0.0004705838,
+        "weight": 0.0004558321,
         "benchmark_weight": 0.0005941832,
         "industry": "美容护理"
       },
       {
         "symbol": "300999",
         "name": "金龙鱼",
-        "weight": 0.0004778246,
+        "weight": 0.00046911,
         "benchmark_weight": 0.0006761394,
         "industry": "农林牧渔"
       },
       {
         "symbol": "301165",
         "name": "锐捷网络",
-        "weight": 0.0181155885,
+        "weight": 0.0188038857,
         "benchmark_weight": 0.0003892924,
         "industry": "通信"
       },
       {
         "symbol": "301236",
         "name": "软通动力",
-        "weight": 0.0005399999,
+        "weight": 0.0006019544,
         "benchmark_weight": 0.0008707857,
         "industry": "计算机"
       },
       {
         "symbol": "301269",
         "name": "华大九天",
-        "weight": 0.0005454572,
+        "weight": 0.0005834067,
         "benchmark_weight": 0.0008502966,
         "industry": "计算机"
       },
       {
         "symbol": "301308",
         "name": "江波龙",
-        "weight": 0.0004698047,
+        "weight": 0.000513844,
         "benchmark_weight": 0.0024279553,
         "industry": "电子"
       },
       {
         "symbol": "302132",
         "name": "中航成飞",
-        "weight": 0.0004580623,
+        "weight": 0.0004715034,
         "benchmark_weight": 0.0008298075,
         "industry": "国防军工"
       },
       {
         "symbol": "600000",
         "name": "浦发银行",
-        "weight": 0.0005145205,
+        "weight": 0.0004926995,
         "benchmark_weight": 0.0060340324,
         "industry": "银行"
       },
       {
         "symbol": "600009",
         "name": "上海机场",
-        "weight": 0.0004739388,
+        "weight": 0.0004717868,
         "benchmark_weight": 0.0013522789,
         "industry": "交通运输"
       },
       {
         "symbol": "600010",
         "name": "包钢股份",
-        "weight": 0.0004658789,
+        "weight": 0.0004577618,
         "benchmark_weight": 0.0020181738,
         "industry": "钢铁"
       },
       {
         "symbol": "600011",
         "name": "华能国际",
-        "weight": 0.0005144604,
+        "weight": 0.0004910595,
         "benchmark_weight": 0.0014854579,
         "industry": "公用事业"
       },
       {
         "symbol": "600015",
         "name": "华夏银行",
-        "weight": 0.0005116999,
+        "weight": 0.0005000805,
         "benchmark_weight": 0.0018337721,
         "industry": "银行"
       },
       {
         "symbol": "600016",
         "name": "民生银行",
-        "weight": 0.0005049598,
+        "weight": 0.0005014855,
         "benchmark_weight": 0.0039646359,
         "industry": "银行"
       },
       {
         "symbol": "600018",
         "name": "上港集团",
-        "weight": 0.0159530858,
+        "weight": 0.0156175699,
         "benchmark_weight": 0.0007888294,
         "industry": "交通运输"
       },
       {
         "symbol": "600019",
         "name": "宝钢股份",
-        "weight": 0.0005164672,
+        "weight": 0.000510952,
         "benchmark_weight": 0.0023767326,
         "industry": "钢铁"
       },
       {
         "symbol": "600023",
         "name": "浙能电力",
-        "weight": 0.0004785884,
+        "weight": 0.0004789824,
         "benchmark_weight": 0.000952742,
         "industry": "公用事业"
       },
       {
         "symbol": "600025",
         "name": "华能水电",
-        "weight": 0.0005266777,
+        "weight": 0.0005154739,
         "benchmark_weight": 0.0009015193,
         "industry": "公用事业"
       },
       {
         "symbol": "600026",
         "name": "中远海能",
-        "weight": 0.0004262142,
+        "weight": 0.0004262252,
         "benchmark_weight": 0.0014342352,
         "industry": "交通运输"
       },
       {
         "symbol": "600027",
         "name": "华电国际",
-        "weight": 0.0004975388,
+        "weight": 0.0004816929,
         "benchmark_weight": 0.0009117638,
         "industry": "公用事业"
       },
       {
         "symbol": "600028",
         "name": "中国石化",
-        "weight": 0.0005351386,
+        "weight": 0.0005174153,
         "benchmark_weight": 0.0038826796,
         "industry": "石油石化"
       },
       {
         "symbol": "600029",
         "name": "南方航空",
-        "weight": 0.000477748,
+        "weight": 0.0004746739,
         "benchmark_weight": 0.0011883663,
         "industry": "交通运输"
       },
       {
         "symbol": "600030",
         "name": "中信证券",
-        "weight": 0.0005027223,
+        "weight": 0.0004981315,
         "benchmark_weight": 0.0107157858,
         "industry": "非银金融"
       },
       {
         "symbol": "600031",
         "name": "三一重工",
-        "weight": 0.0005095642,
+        "weight": 0.0005167521,
         "benchmark_weight": 0.0047534652,
         "industry": "机械设备"
       },
       {
         "symbol": "600036",
         "name": "招商银行",
-        "weight": 0.0279914163,
+        "weight": 0.0272587194,
         "benchmark_weight": 0.0243410202,
         "industry": "银行"
       },
       {
         "symbol": "600039",
         "name": "四川路桥",
-        "weight": 0.0005094766,
+        "weight": 0.0005025422,
         "benchmark_weight": 0.0009937201,
         "industry": "建筑装饰"
       },
       {
         "symbol": "600048",
         "name": "保利发展",
-        "weight": 0.0004625131,
+        "weight": 0.0004558308,
         "benchmark_weight": 0.0017518158,
         "industry": "房地产"
       },
       {
         "symbol": "600050",
         "name": "中国联通",
-        "weight": 0.0004947564,
+        "weight": 0.0004792617,
         "benchmark_weight": 0.0031040947,
         "industry": "通信"
       },
       {
         "symbol": "600061",
         "name": "国投资本",
-        "weight": 0.0004802442,
+        "weight": 0.000471127,
         "benchmark_weight": 0.0006761394,
         "industry": "非银金融"
       },
       {
         "symbol": "600066",
         "name": "宇通客车",
-        "weight": 0.0005253723,
+        "weight": 0.0005106124,
         "benchmark_weight": 0.0017518158,
         "industry": "汽车"
       },
       {
         "symbol": "600085",
         "name": "同仁堂",
-        "weight": 0.0004666304,
+        "weight": 0.0004580806,
         "benchmark_weight": 0.0007785848,
         "industry": "医药生物"
       },
       {
         "symbol": "600089",
         "name": "特变电工",
-        "weight": 0.000557066,
+        "weight": 0.0005539468,
         "benchmark_weight": 0.0039646359,
         "industry": "电力设备"
       },
       {
         "symbol": "600104",
         "name": "上汽集团",
-        "weight": 0.0155446812,
+        "weight": 0.0154293527,
         "benchmark_weight": 0.0021206192,
         "industry": "汽车"
       },
       {
         "symbol": "600111",
         "name": "北方稀土",
-        "weight": 0.0016874586,
+        "weight": 0.0016771909,
         "benchmark_weight": 0.0039134132,
         "industry": "有色金属"
       },
       {
         "symbol": "600115",
         "name": "中国东航",
-        "weight": 0.0004885,
+        "weight": 0.0004866047,
         "benchmark_weight": 0.0012498335,
         "industry": "交通运输"
       },
       {
         "symbol": "600118",
         "name": "中国卫星",
-        "weight": 0.0004376906,
+        "weight": 0.000456408,
         "benchmark_weight": 0.0014957024,
         "industry": "国防军工"
       },
       {
         "symbol": "600150",
         "name": "中国船舶",
-        "weight": 0.0005075986,
+        "weight": 0.0005090622,
         "benchmark_weight": 0.0068126172,
         "industry": "国防军工"
       },
       {
         "symbol": "600160",
         "name": "巨化股份",
-        "weight": 0.0004071142,
+        "weight": 0.0004224416,
         "benchmark_weight": 0.0017518158,
         "industry": "基础化工"
       },
       {
         "symbol": "600176",
         "name": "中国巨石",
-        "weight": 0.0004948005,
+        "weight": 0.0005372784,
         "benchmark_weight": 0.0030016494,
         "industry": "建筑材料"
       },
       {
         "symbol": "600183",
         "name": "生益科技",
-        "weight": 0.0145270001,
+        "weight": 0.0157794064,
         "benchmark_weight": 0.0057266962,
         "industry": "电子"
       },
       {
         "symbol": "600188",
         "name": "兖矿能源",
-        "weight": 0.0004384211,
+        "weight": 0.0004298731,
         "benchmark_weight": 0.0015571696,
         "industry": "煤炭"
       },
       {
         "symbol": "600196",
         "name": "复星医药",
-        "weight": 0.0004609053,
+        "weight": 0.0004530208,
         "benchmark_weight": 0.0013010562,
         "industry": "医药生物"
       },
       {
         "symbol": "600219",
         "name": "南山铝业",
-        "weight": 0.0005023496,
+        "weight": 0.000490268,
         "benchmark_weight": 0.0013317898,
         "industry": "有色金属"
       },
       {
         "symbol": "600221",
         "name": "海航控股",
-        "weight": 0.0004906286,
+        "weight": 0.0004845028,
         "benchmark_weight": 0.0013317898,
         "industry": "交通运输"
       },
       {
         "symbol": "600233",
         "name": "圆通速递",
-        "weight": 0.000509813,
+        "weight": 0.0005117057,
         "benchmark_weight": 0.0013522789,
         "industry": "交通运输"
       },
       {
         "symbol": "600276",
         "name": "恒瑞医药",
-        "weight": 0.0004924421,
+        "weight": 0.0004875864,
         "benchmark_weight": 0.0097732884,
         "industry": "医药生物"
       },
       {
         "symbol": "600309",
         "name": "万华化学",
-        "weight": 0.0078512385,
+        "weight": 0.0077353236,
         "benchmark_weight": 0.0059520761,
         "industry": "基础化工"
       },
       {
         "symbol": "600346",
         "name": "恒力石化",
-        "weight": 0.0004682649,
+        "weight": 0.0004550742,
         "benchmark_weight": 0.0015161915,
         "industry": "石油石化"
       },
       {
         "symbol": "600362",
         "name": "江西铜业",
-        "weight": 0.0004571519,
+        "weight": 0.0004578266,
         "benchmark_weight": 0.001505947,
         "industry": "有色金属"
       },
       {
         "symbol": "600372",
         "name": "中航机载",
-        "weight": 0.0152117038,
+        "weight": 0.0152059548,
         "benchmark_weight": 0.0011883663,
         "industry": "国防军工"
       },
       {
         "symbol": "600406",
         "name": "国电南瑞",
-        "weight": 0.0198568625,
+        "weight": 0.0193403076,
         "benchmark_weight": 0.0042002602,
         "industry": "电力设备"
       },
       {
         "symbol": "600415",
         "name": "小商品城",
-        "weight": 0.0005191824,
+        "weight": 0.0005122768,
         "benchmark_weight": 0.0014137461,
         "industry": "商贸零售"
       },
       {
         "symbol": "600426",
         "name": "华鲁恒升",
-        "weight": 0.0004532349,
+        "weight": 0.0004647981,
         "benchmark_weight": 0.001659615,
         "industry": "基础化工"
       },
       {
         "symbol": "600436",
         "name": "片仔癀",
-        "weight": 0.0005028363,
+        "weight": 0.0004883201,
         "benchmark_weight": 0.0017518158,
         "industry": "医药生物"
       },
       {
         "symbol": "600460",
         "name": "士兰微",
-        "weight": 0.0004726109,
+        "weight": 0.0005025178,
         "benchmark_weight": 0.0012088554,
         "industry": "电子"
       },
       {
         "symbol": "600482",
         "name": "中国动力",
-        "weight": 0.0067518151,
+        "weight": 0.0067514026,
         "benchmark_weight": 0.001526436,
         "industry": "电力设备"
       },
       {
         "symbol": "600489",
         "name": "中金黄金",
-        "weight": 0.0004733979,
+        "weight": 0.0004661769,
         "benchmark_weight": 0.0025304007,
         "industry": "有色金属"
       },
       {
         "symbol": "600515",
         "name": "海南机场",
-        "weight": 0.0004679665,
+        "weight": 0.0004509342,
         "benchmark_weight": 0.0006658949,
         "industry": "房地产"
       },
       {
         "symbol": "600519",
         "name": "贵州茅台",
-        "weight": 0.0545117695,
+        "weight": 0.0535803227,
         "benchmark_weight": 0.0392980443,
         "industry": "食品饮料"
       },
       {
         "symbol": "600522",
         "name": "中天科技",
-        "weight": 0.0004747028,
+        "weight": 0.0005026698,
         "benchmark_weight": 0.0028582259,
         "industry": "通信"
       },
       {
         "symbol": "600547",
         "name": "山东黄金",
-        "weight": 0.0005241835,
+        "weight": 0.0005229412,
         "benchmark_weight": 0.0019054839,
         "industry": "有色金属"
       },
       {
         "symbol": "600549",
         "name": "厦门钨业",
-        "weight": 0.0004826503,
+        "weight": 0.0004978259,
         "benchmark_weight": 0.001659615,
         "industry": "有色金属"
       },
       {
         "symbol": "600570",
         "name": "恒生电子",
-        "weight": 0.0004738485,
+        "weight": 0.0004667672,
         "benchmark_weight": 0.0012908117,
         "industry": "计算机"
       },
       {
         "symbol": "600584",
         "name": "长电科技",
-        "weight": 0.0005128821,
+        "weight": 0.0005571341,
         "benchmark_weight": 0.003165562,
         "industry": "电子"
       },
       {
         "symbol": "600585",
         "name": "海螺水泥",
-        "weight": 0.0004862584,
+        "weight": 0.0004828951,
         "benchmark_weight": 0.0019669511,
         "industry": "建筑材料"
       },
       {
         "symbol": "600588",
         "name": "用友网络",
-        "weight": 0.0004401234,
+        "weight": 0.0004414548,
         "benchmark_weight": 0.000819563,
         "industry": "计算机"
       },
       {
         "symbol": "600600",
         "name": "青岛啤酒",
-        "weight": 0.0005314293,
+        "weight": 0.0005205731,
         "benchmark_weight": 0.0008093184,
         "industry": "食品饮料"
       },
       {
         "symbol": "600660",
         "name": "福耀玻璃",
-        "weight": 0.018724534,
+        "weight": 0.0183699975,
         "benchmark_weight": 0.003872435,
         "industry": "汽车"
       },
       {
         "symbol": "600674",
         "name": "川投能源",
-        "weight": 0.0005129336,
+        "weight": 0.0005043267,
         "benchmark_weight": 0.0015776587,
         "industry": "公用事业"
       },
       {
         "symbol": "600690",
         "name": "海尔智家",
-        "weight": 0.0005264424,
+        "weight": 0.00051633,
         "benchmark_weight": 0.0035138762,
         "industry": "家用电器"
       },
       {
         "symbol": "600741",
         "name": "华域汽车",
-        "weight": 0.0005118827,
+        "weight": 0.0004996112,
         "benchmark_weight": 0.0011473882,
         "industry": "汽车"
       },
       {
         "symbol": "600760",
         "name": "中航沈飞",
-        "weight": 0.015819398,
+        "weight": 0.0160972459,
         "benchmark_weight": 0.0024381998,
         "industry": "国防军工"
       },
       {
         "symbol": "600795",
         "name": "国电电力",
-        "weight": 0.0005018015,
+        "weight": 0.0004909382,
         "benchmark_weight": 0.0021513528,
         "industry": "公用事业"
       },
       {
         "symbol": "600803",
         "name": "新奥股份",
-        "weight": 0.0005215794,
+        "weight": 0.0004909019,
         "benchmark_weight": 0.0008707857,
         "industry": "公用事业"
       },
       {
         "symbol": "600809",
         "name": "山西汾酒",
-        "weight": 0.0004916761,
+        "weight": 0.0004917166,
         "benchmark_weight": 0.0027865141,
         "industry": "食品饮料"
       },
       {
         "symbol": "600845",
         "name": "宝信软件",
-        "weight": 0.0004712454,
+        "weight": 0.0004722214,
         "benchmark_weight": 0.0006249168,
         "industry": "计算机"
       },
       {
         "symbol": "600875",
         "name": "东方电气",
-        "weight": 0.0004519893,
+        "weight": 0.0004575014,
         "benchmark_weight": 0.0014854579,
         "industry": "电力设备"
       },
       {
         "symbol": "600886",
         "name": "国投电力",
-        "weight": 0.0005042117,
+        "weight": 0.0004909057,
         "benchmark_weight": 0.0017518158,
         "industry": "公用事业"
       },
       {
         "symbol": "600887",
         "name": "伊利股份",
-        "weight": 0.0005228343,
+        "weight": 0.0005132999,
         "benchmark_weight": 0.0086156557,
         "industry": "食品饮料"
       },
       {
         "symbol": "600893",
         "name": "航发动力",
-        "weight": 0.00043742,
+        "weight": 0.0004430095,
         "benchmark_weight": 0.0022333091,
         "industry": "国防军工"
       },
       {
         "symbol": "600900",
         "name": "长江电力",
-        "weight": 0.0014873641,
+        "weight": 0.0014598126,
         "benchmark_weight": 0.0164322375,
         "industry": "公用事业"
       },
       {
         "symbol": "600905",
         "name": "三峡能源",
-        "weight": 0.0004516471,
+        "weight": 0.000446008,
         "benchmark_weight": 0.0021615973,
         "industry": "公用事业"
       },
       {
         "symbol": "600918",
         "name": "中泰证券",
-        "weight": 0.0004843841,
+        "weight": 0.0004783363,
         "benchmark_weight": 0.0007376067,
         "industry": "非银金融"
       },
       {
         "symbol": "600919",
         "name": "江苏银行",
-        "weight": 0.0005641748,
+        "weight": 0.0005610132,
         "benchmark_weight": 0.0085951666,
         "industry": "银行"
       },
       {
         "symbol": "600926",
         "name": "杭州银行",
-        "weight": 0.0005102665,
+        "weight": 0.0005006283,
         "benchmark_weight": 0.0039236577,
         "industry": "银行"
       },
       {
         "symbol": "600930",
         "name": "华电新能",
-        "weight": 0.000511744,
+        "weight": 0.0005053546,
         "benchmark_weight": 0.0005736941,
         "industry": "公用事业"
       },
       {
         "symbol": "600938",
         "name": "中国海油",
-        "weight": 0.0004309225,
+        "weight": 0.0004243117,
         "benchmark_weight": 0.0038826796,
         "industry": "石油石化"
       },
       {
         "symbol": "600941",
         "name": "中国移动",
-        "weight": 0.0005032754,
+        "weight": 0.0004833912,
         "benchmark_weight": 0.0041592821,
         "industry": "通信"
       },
       {
         "symbol": "600989",
         "name": "宝丰能源",
-        "weight": 0.0004378405,
+        "weight": 0.0004431831,
         "benchmark_weight": 0.00221282,
         "industry": "基础化工"
       },
       {
         "symbol": "600999",
         "name": "招商证券",
-        "weight": 0.0004962361,
+        "weight": 0.0004955782,
         "benchmark_weight": 0.0026021124,
         "industry": "非银金融"
       },
       {
         "symbol": "601006",
         "name": "大秦铁路",
-        "weight": 0.0004964736,
+        "weight": 0.0004754836,
         "benchmark_weight": 0.002612357,
         "industry": "交通运输"
       },
       {
         "symbol": "601009",
         "name": "南京银行",
-        "weight": 0.0005357949,
+        "weight": 0.0005315649,
         "benchmark_weight": 0.003452409,
         "industry": "银行"
       },
       {
         "symbol": "601012",
         "name": "隆基绿能",
-        "weight": 0.0004680312,
+        "weight": 0.0004630204,
         "benchmark_weight": 0.0030118939,
         "industry": "电力设备"
       },
       {
         "symbol": "601018",
         "name": "宁波港",
-        "weight": 0.000500082,
+        "weight": 0.0004854364,
         "benchmark_weight": 0.0006249168,
         "industry": "交通运输"
       },
       {
         "symbol": "601021",
         "name": "春秋航空",
-        "weight": 0.0005157986,
+        "weight": 0.000518402,
         "benchmark_weight": 0.0008912747,
         "industry": "交通运输"
       },
       {
         "symbol": "601058",
         "name": "赛轮轮胎",
-        "weight": 0.0005257375,
+        "weight": 0.00052087,
         "benchmark_weight": 0.0013830125,
         "industry": "汽车"
       },
       {
         "symbol": "601066",
         "name": "中信建投",
-        "weight": 0.0158943545,
+        "weight": 0.0157660316,
         "benchmark_weight": 0.0012703226,
         "industry": "非银金融"
       },
       {
         "symbol": "601077",
         "name": "渝农商行",
-        "weight": 0.0004846055,
+        "weight": 0.0004744373,
         "benchmark_weight": 0.0017415713,
         "industry": "银行"
       },
       {
         "symbol": "601088",
         "name": "中国神华",
-        "weight": 0.0206527205,
+        "weight": 0.0201905958,
         "benchmark_weight": 0.0064540584,
         "industry": "煤炭"
       },
       {
         "symbol": "601100",
         "name": "恒立液压",
-        "weight": 0.0018497372,
+        "weight": 0.0019781705,
         "benchmark_weight": 0.0020079293,
         "industry": "机械设备"
       },
       {
         "symbol": "601111",
         "name": "中国国航",
-        "weight": 0.0004776604,
+        "weight": 0.0004738309,
         "benchmark_weight": 0.0012190999,
         "industry": "交通运输"
       },
       {
         "symbol": "601117",
         "name": "中国化学",
-        "weight": 0.0004839148,
+        "weight": 0.0004788928,
         "benchmark_weight": 0.0011781218,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601127",
         "name": "赛力斯",
-        "weight": 0.0004728741,
+        "weight": 0.0004721015,
         "benchmark_weight": 0.0014957024,
         "industry": "汽车"
       },
       {
         "symbol": "601136",
         "name": "首创证券",
-        "weight": 0.0004866101,
+        "weight": 0.0004837813,
         "benchmark_weight": 0.0003073361,
         "industry": "非银金融"
       },
       {
         "symbol": "601138",
         "name": "工业富联",
-        "weight": 0.0228079498,
+        "weight": 0.0230497921,
         "benchmark_weight": 0.0080624507,
         "industry": "电子"
       },
       {
         "symbol": "601166",
         "name": "兴业银行",
-        "weight": 0.000503873,
+        "weight": 0.0004840077,
         "benchmark_weight": 0.0150287359,
         "industry": "银行"
       },
       {
         "symbol": "601169",
         "name": "北京银行",
-        "weight": 0.0005182333,
+        "weight": 0.0005035214,
         "benchmark_weight": 0.0037802342,
         "industry": "银行"
       },
       {
         "symbol": "601186",
         "name": "中国铁建",
-        "weight": 0.0155560191,
+        "weight": 0.0153273877,
         "benchmark_weight": 0.0012600781,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601211",
         "name": "国泰海通",
-        "weight": 0.0004990504,
+        "weight": 0.0004900472,
         "benchmark_weight": 0.0080931843,
         "industry": "非银金融"
       },
       {
         "symbol": "601225",
         "name": "陕西煤业",
-        "weight": 0.0004972753,
+        "weight": 0.0004896804,
         "benchmark_weight": 0.0049173778,
         "industry": "煤炭"
       },
       {
         "symbol": "601229",
         "name": "上海银行",
-        "weight": 0.0004912101,
+        "weight": 0.0004822059,
         "benchmark_weight": 0.0041797711,
         "industry": "银行"
       },
       {
         "symbol": "601288",
         "name": "农业银行",
-        "weight": 0.0005161082,
+        "weight": 0.0004987609,
         "benchmark_weight": 0.0097118212,
         "industry": "银行"
       },
       {
         "symbol": "601318",
         "name": "中国平安",
-        "weight": 0.0105851955,
+        "weight": 0.0106029384,
         "benchmark_weight": 0.0254166965,
         "industry": "非银金融"
       },
       {
         "symbol": "601319",
         "name": "中国人保",
-        "weight": 0.0158099391,
+        "weight": 0.0159110949,
         "benchmark_weight": 0.0010756764,
         "industry": "非银金融"
       },
       {
         "symbol": "601328",
         "name": "交通银行",
-        "weight": 0.0005164728,
+        "weight": 0.0004958457,
         "benchmark_weight": 0.0103982052,
         "industry": "银行"
       },
       {
         "symbol": "601336",
         "name": "新华保险",
-        "weight": 0.0005097037,
+        "weight": 0.0005260551,
         "benchmark_weight": 0.0018952394,
         "industry": "非银金融"
       },
       {
         "symbol": "601360",
         "name": "三六零",
-        "weight": 0.0004606362,
+        "weight": 0.0004668996,
         "benchmark_weight": 0.001239589,
         "industry": "计算机"
       },
       {
         "symbol": "601377",
         "name": "兴业证券",
-        "weight": 0.0004772503,
+        "weight": 0.0004688337,
         "benchmark_weight": 0.001659615,
         "industry": "非银金融"
       },
       {
         "symbol": "601390",
         "name": "中国中铁",
-        "weight": 0.0004890635,
+        "weight": 0.0004821845,
         "benchmark_weight": 0.0019669511,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601398",
         "name": "工商银行",
-        "weight": 0.0285489912,
+        "weight": 0.0278842948,
         "benchmark_weight": 0.0127851823,
         "industry": "银行"
       },
       {
         "symbol": "601456",
         "name": "国联民生",
-        "weight": 0.0004866397,
+        "weight": 0.0004771874,
         "benchmark_weight": 0.0011166545,
         "industry": "非银金融"
       },
       {
         "symbol": "601600",
         "name": "中国铝业",
-        "weight": 0.0004731794,
+        "weight": 0.0004662261,
         "benchmark_weight": 0.0030631166,
         "industry": "有色金属"
       },
       {
         "symbol": "601601",
         "name": "中国太保",
-        "weight": 0.0005131115,
+        "weight": 0.000528265,
         "benchmark_weight": 0.0047432207,
         "industry": "非银金融"
       },
       {
         "symbol": "601607",
         "name": "上海医药",
-        "weight": 0.0151344062,
+        "weight": 0.0148718445,
         "benchmark_weight": 0.0008298075,
         "industry": "医药生物"
       },
       {
         "symbol": "601618",
         "name": "中国中冶",
-        "weight": 0.0004920929,
+        "weight": 0.0004902876,
         "benchmark_weight": 0.0007888294,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601628",
         "name": "中国人寿",
-        "weight": 0.017714891,
+        "weight": 0.0186641877,
         "benchmark_weight": 0.0026021124,
         "industry": "非银金融"
       },
       {
         "symbol": "601633",
         "name": "长城汽车",
-        "weight": 0.0004349338,
+        "weight": 0.0004274726,
         "benchmark_weight": 0.0007888294,
         "industry": "汽车"
       },
       {
         "symbol": "601658",
         "name": "邮储银行",
-        "weight": 0.0005048408,
+        "weight": 0.0004893845,
         "benchmark_weight": 0.0028582259,
         "industry": "银行"
       },
       {
         "symbol": "601668",
         "name": "中国建筑",
-        "weight": 0.0004823056,
+        "weight": 0.0004729962,
         "benchmark_weight": 0.0043436837,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601669",
         "name": "中国电建",
-        "weight": 0.0004818101,
+        "weight": 0.0004781694,
         "benchmark_weight": 0.0017210822,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601688",
         "name": "华泰证券",
-        "weight": 0.0004916015,
+        "weight": 0.0004877698,
         "benchmark_weight": 0.0044871073,
         "industry": "非银金融"
       },
       {
         "symbol": "601689",
         "name": "拓普集团",
-        "weight": 0.0005561218,
+        "weight": 0.0006026672,
         "benchmark_weight": 0.0016903486,
         "industry": "汽车"
       },
       {
         "symbol": "601698",
         "name": "中国卫通",
-        "weight": 0.0004511655,
+        "weight": 0.0004623904,
         "benchmark_weight": 0.0012600781,
         "industry": "国防军工"
       },
       {
         "symbol": "601727",
         "name": "上海电气",
-        "weight": 0.0167060115,
+        "weight": 0.0162193802,
         "benchmark_weight": 0.0016903486,
         "industry": "电力设备"
       },
       {
         "symbol": "601728",
         "name": "中国电信",
-        "weight": 0.0005274416,
+        "weight": 0.0005090854,
         "benchmark_weight": 0.0049173778,
         "industry": "通信"
       },
       {
         "symbol": "601766",
         "name": "中国中车",
-        "weight": 0.0193555046,
+        "weight": 0.0190194965,
         "benchmark_weight": 0.0035958325,
         "industry": "机械设备"
       },
       {
         "symbol": "601788",
         "name": "光大证券",
-        "weight": 0.0004941565,
+        "weight": 0.0004879867,
         "benchmark_weight": 0.0011576327,
         "industry": "非银金融"
       },
       {
         "symbol": "601800",
         "name": "中国交建",
-        "weight": 0.0004710246,
+        "weight": 0.0004651436,
         "benchmark_weight": 0.0009937201,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601816",
         "name": "京沪高铁",
-        "weight": 0.0005000144,
+        "weight": 0.0004861879,
         "benchmark_weight": 0.0068945735,
         "industry": "交通运输"
       },
       {
         "symbol": "601818",
         "name": "光大银行",
-        "weight": 0.000545893,
+        "weight": 0.0005306181,
         "benchmark_weight": 0.0026021124,
         "industry": "银行"
       },
       {
         "symbol": "601825",
         "name": "沪农商行",
-        "weight": 0.0005181009,
+        "weight": 0.0005062827,
         "benchmark_weight": 0.002345999,
         "industry": "银行"
       },
       {
         "symbol": "601838",
         "name": "成都银行",
-        "weight": 0.0005200986,
+        "weight": 0.0005104068,
         "benchmark_weight": 0.0022947763,
         "industry": "银行"
       },
       {
         "symbol": "601857",
         "name": "中国石油",
-        "weight": 0.0145860693,
+        "weight": 0.0143126349,
         "benchmark_weight": 0.0080931843,
         "industry": "石油石化"
       },
       {
         "symbol": "601868",
         "name": "中国能建",
-        "weight": 0.0004886179,
+        "weight": 0.0004845029,
         "benchmark_weight": 0.0014239907,
         "industry": "建筑装饰"
       },
       {
         "symbol": "601872",
         "name": "招商轮船",
-        "weight": 0.0004298169,
+        "weight": 0.0004283833,
         "benchmark_weight": 0.0025816233,
         "industry": "交通运输"
       },
       {
         "symbol": "601877",
         "name": "正泰电器",
-        "weight": 0.015353476,
+        "weight": 0.015043352,
         "benchmark_weight": 0.0011576327,
         "industry": "电力设备"
       },
       {
         "symbol": "601878",
         "name": "浙商证券",
-        "weight": 0.0004954568,
+        "weight": 0.0004857142,
         "benchmark_weight": 0.0010551873,
         "industry": "非银金融"
       },
       {
         "symbol": "601881",
         "name": "中国银河",
-        "weight": 0.0004921711,
+        "weight": 0.000490638,
         "benchmark_weight": 0.0010859209,
         "industry": "非银金融"
       },
       {
         "symbol": "601888",
         "name": "中国中免",
-        "weight": 0.0004664948,
+        "weight": 0.0004641032,
         "benchmark_weight": 0.00221282,
         "industry": "商贸零售"
       },
       {
         "symbol": "601898",
         "name": "中煤能源",
-        "weight": 0.0004643113,
+        "weight": 0.0004541053,
         "benchmark_weight": 0.0011473882,
         "industry": "煤炭"
       },
       {
         "symbol": "601899",
         "name": "紫金矿业",
-        "weight": 0.0303154202,
+        "weight": 0.0299961732,
         "benchmark_weight": 0.0205402969,
         "industry": "有色金属"
       },
       {
         "symbol": "601901",
         "name": "方正证券",
-        "weight": 0.0004919671,
+        "weight": 0.0004904515,
         "benchmark_weight": 0.0011986108,
         "industry": "非银金融"
       },
       {
         "symbol": "601916",
         "name": "浙商银行",
-        "weight": 0.0005171802,
+        "weight": 0.0004993228,
         "benchmark_weight": 0.0020079293,
         "industry": "银行"
       },
       {
         "symbol": "601919",
         "name": "中远海控",
-        "weight": 0.000548391,
+        "weight": 0.0005427642,
         "benchmark_weight": 0.0050608013,
         "industry": "交通运输"
       },
       {
         "symbol": "601939",
         "name": "建设银行",
-        "weight": 0.0005048568,
+        "weight": 0.000495396,
         "benchmark_weight": 0.0045895526,
         "industry": "银行"
       },
       {
         "symbol": "601985",
         "name": "中国核电",
-        "weight": 0.0004978437,
+        "weight": 0.0004821278,
         "benchmark_weight": 0.0036368107,
         "industry": "公用事业"
       },
       {
         "symbol": "601988",
         "name": "中国银行",
-        "weight": 0.019996933,
+        "weight": 0.0196453114,
         "benchmark_weight": 0.0045793081,
         "industry": "银行"
       },
       {
         "symbol": "601998",
         "name": "中信银行",
-        "weight": 0.0176187696,
+        "weight": 0.017178336,
         "benchmark_weight": 0.0022640427,
         "industry": "银行"
       },
       {
         "symbol": "603019",
         "name": "中科曙光",
-        "weight": 0.0005098763,
+        "weight": 0.000527879,
         "benchmark_weight": 0.0047124871,
         "industry": "计算机"
       },
       {
         "symbol": "603259",
         "name": "药明康德",
-        "weight": 0.0009356518,
+        "weight": 0.000921032,
         "benchmark_weight": 0.0158585434,
         "industry": "医药生物"
       },
       {
         "symbol": "603260",
         "name": "合盛硅业",
-        "weight": 0.0004206814,
+        "weight": 0.0004282569,
         "benchmark_weight": 0.0004610042,
         "industry": "基础化工"
       },
       {
         "symbol": "603288",
         "name": "海天味业",
-        "weight": 0.0080882848,
+        "weight": 0.0078925984,
         "benchmark_weight": 0.0026226015,
         "industry": "食品饮料"
       },
       {
         "symbol": "603296",
         "name": "华勤技术",
-        "weight": 0.0005301991,
+        "weight": 0.000550986,
         "benchmark_weight": 0.0016186369,
         "industry": "电子"
       },
       {
         "symbol": "603369",
         "name": "今世缘",
-        "weight": 0.0004547638,
+        "weight": 0.0004503245,
         "benchmark_weight": 0.0011371436,
         "industry": "食品饮料"
       },
       {
         "symbol": "603392",
         "name": "万泰生物",
-        "weight": 0.0004301074,
+        "weight": 0.0004235586,
         "benchmark_weight": 0.0003995369,
         "industry": "医药生物"
       },
       {
         "symbol": "603501",
         "name": "豪威集团",
-        "weight": 0.0006233976,
+        "weight": 0.0005991337,
         "benchmark_weight": 0.0031553174,
         "industry": "电子"
       },
       {
         "symbol": "603799",
         "name": "华友钴业",
-        "weight": 0.0005289961,
+        "weight": 0.0005296966,
         "benchmark_weight": 0.002059152,
         "industry": "有色金属"
       },
       {
         "symbol": "603893",
         "name": "瑞芯微",
-        "weight": 0.000572691,
+        "weight": 0.000622105,
         "benchmark_weight": 0.0017005932,
         "industry": "电子"
       },
       {
         "symbol": "603986",
         "name": "兆易创新",
-        "weight": 0.0004013751,
+        "weight": 0.0004359926,
         "benchmark_weight": 0.0077756037,
         "industry": "电子"
       },
       {
         "symbol": "603993",
         "name": "洛阳钼业",
-        "weight": 0.0173509878,
+        "weight": 0.0172419779,
         "benchmark_weight": 0.005378382,
         "industry": "有色金属"
       },
       {
         "symbol": "605117",
         "name": "德业股份",
-        "weight": 0.0005269049,
+        "weight": 0.0005177861,
         "benchmark_weight": 0.0015571696,
         "industry": "电力设备"
       },
       {
         "symbol": "605499",
         "name": "东鹏饮料",
-        "weight": 0.0004829334,
+        "weight": 0.0004794212,
         "benchmark_weight": 0.0013215453,
         "industry": "食品饮料"
       },
       {
         "symbol": "688008",
         "name": "澜起科技",
-        "weight": 0.0004307888,
+        "weight": 0.0004534898,
         "benchmark_weight": 0.0081956297,
         "industry": "电子"
       },
       {
         "symbol": "688009",
         "name": "中国通号",
-        "weight": 0.0161500814,
+        "weight": 0.0159484377,
         "benchmark_weight": 0.0005736941,
         "industry": "机械设备"
       },
       {
         "symbol": "688036",
         "name": "传音控股",
-        "weight": 0.0005000241,
+        "weight": 0.0005182698,
         "benchmark_weight": 0.0014342352,
         "industry": "电子"
       },
       {
         "symbol": "688041",
         "name": "海光信息",
-        "weight": 0.0017719153,
+        "weight": 0.0018750108,
         "benchmark_weight": 0.0071506869,
         "industry": "电子"
       },
       {
         "symbol": "688047",
         "name": "龙芯中科",
-        "weight": 0.0005458312,
+        "weight": 0.0005504195,
         "benchmark_weight": 0.0007478512,
         "industry": "电子"
       },
       {
         "symbol": "688082",
         "name": "盛美上海",
-        "weight": 0.0197025052,
+        "weight": 0.0220865668,
         "benchmark_weight": 0.0010859209,
         "industry": "电子"
       },
       {
         "symbol": "688111",
         "name": "金山办公",
-        "weight": 0.0005163269,
+        "weight": 0.0005187645,
         "benchmark_weight": 0.0021923309,
         "industry": "计算机"
       },
       {
         "symbol": "688126",
         "name": "沪硅产业",
-        "weight": 0.0006077853,
+        "weight": 0.0006393046,
         "benchmark_weight": 0.0012088554,
         "industry": "电子"
       },
       {
         "symbol": "688183",
         "name": "生益电子",
-        "weight": 0.0007172338,
+        "weight": 0.0007279952,
         "benchmark_weight": 0.0009834756,
         "industry": "电子"
       },
       {
         "symbol": "688223",
         "name": "晶科能源",
-        "weight": 0.0004725908,
+        "weight": 0.0004666902,
         "benchmark_weight": 0.0007068731,
         "industry": "电力设备"
       },
       {
         "symbol": "688256",
         "name": "寒武纪",
-        "weight": 0.0022735778,
+        "weight": 0.0022973566,
         "benchmark_weight": 0.0124880907,
         "industry": "电子"
       },
       {
         "symbol": "688271",
         "name": "联影医疗",
-        "weight": 0.0004958941,
+        "weight": 0.0004883187,
         "benchmark_weight": 0.0025713788,
         "industry": "医药生物"
       },
       {
         "symbol": "688303",
         "name": "大全能源",
-        "weight": 0.0053406798,
+        "weight": 0.0054759928,
         "benchmark_weight": 0.0004712487,
         "industry": "电力设备"
       },
       {
         "symbol": "688396",
         "name": "华润微",
-        "weight": 0.00146111,
+        "weight": 0.001484157,
         "benchmark_weight": 0.0010859209,
         "industry": "电子"
       },
       {
         "symbol": "688472",
         "name": "阿特斯",
-        "weight": 0.0004659768,
+        "weight": 0.0004583775,
         "benchmark_weight": 0.0005019823,
         "industry": "电力设备"
       },
       {
         "symbol": "688506",
         "name": "百利天恒",
-        "weight": 0.0005003244,
+        "weight": 0.0005076737,
         "benchmark_weight": 0.0009117638,
         "industry": "医药生物"
       },
       {
         "symbol": "688521",
         "name": "芯原股份",
-        "weight": 0.000438136,
+        "weight": 0.0004838763,
         "benchmark_weight": 0.0018645058,
         "industry": "电子"
       },
       {
         "symbol": "688981",
         "name": "中芯国际",
-        "weight": 0.0262247475,
+        "weight": 0.0261400666,
         "benchmark_weight": 0.0089025027,
         "industry": "电子"
       }
@@ -3987,6 +3987,11 @@
         "date": "2026-11-27T00:00:00.000",
         "nav": 0.9696699524,
         "benchmark_nav": 0.9742126637
+      },
+      {
+        "date": "2026-11-30T00:00:00.000",
+        "nav": 0.981929951,
+        "benchmark_nav": 0.9865017445
       }
     ]
   }
